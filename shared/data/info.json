@@ -1,0 +1,98 @@
+{
+  "longitude": -119.7186402,
+  "input_id": "75147431-8cf2-4897-bbef-ecdd963fca81",
+  "link": "https://www.google.com/maps/place/Caliber+Contracting+Services,+Inc/data=!4m7!3m6!1s0x80945d08df3b320b:0xf1ffc661ec802f1c!8m2!3d36.7867219!4d-119.7186402!16s%2Fg%2F11nmltw9y3!19sChIJCzI73whdlIARHC-A7GHG__E?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "17437874406083800860",
+  "title": "Caliber Contracting Services, Inc",
+  "categories": [
+    "General contractor"
+  ],
+  "category": "General contractor",
+  "address": "5191 E Dakota Ave, Fresno, CA 93727",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 330-6300",
+  "plus_code": "Q7PJ+MG Fresno, California",
+  "review_count": 1,
+  "review_rating": 4,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 0
+  },
+  "latitude": 36.786721899999996,
+  "longtitude": -119.7186402,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ubjnUcJwTrIX0cv3drLQBQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=90.13304&pitch=0&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945d08df3b320b:0xf1ffc661ec802f1c",
+  "street_view_url": "",
+  "place_id": "ChIJCzI73whdlIARHC-A7GHG__E",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "107759132922277112260",
+    "name": "Caliber Contracting Services, Inc (Owner)",
+    "link": "https://www.google.com/maps/contrib/107759132922277112260"
+  },
+  "complete_address": {
+    "borough": "McLane",
+    "street": "5191 E Dakota Ave",
+    "city": "Fresno",
+    "postal_code": "93727",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "B Casillas",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLE6jO5ytiE4LhmEgXqrqYuieNt5NGWwoQv-ohA434rRcgTfQ=s120-c-rp-mo-br100",
+      "Rating": 4,
+      "Description": "",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURYeU5QYWpBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/111402858308430731967/reviews?hl=en-US",
+      "posted_at_unix_micros": 1729688834926808,
+      "updated_at_unix_micros": 1729688834926808,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2024-10-23T13:07:14.926808Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
